@@ -154,7 +154,7 @@ Java, Maven и PostgreSQL отдельно устанавливать не тр�
 Клонируйте репозиторий:
 
 ```bash
-git clone <REPOSITORY_URL>
+git clone https://github.com/Xanabel/learnhub.git
 ```
 
 Перейдите в папку проекта:
@@ -162,8 +162,6 @@ git clone <REPOSITORY_URL>
 ```bash
 cd learnhub
 ```
-
-Замените `<REPOSITORY_URL>` на действительную ссылку GitHub после публикации проекта.
 
 ### 2. Настройка переменных окружения
 
